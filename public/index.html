@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- Survey Source Version: 1.13 | Source Timestamp: 2026-11-30 06:46 UTC -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kurze Umfrage über Kunst, ihre Entstehung und ihren persönlichen Wert.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Kunst und ihre Entstehung – Deine Perspektive</title>
+  <link rel="stylesheet" href="styles.css?v=20261130-0646">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">Kurze Umfrage · ca. 3 Minuten</p>
+      <h1>Was macht Kunst für Dich wertvoll?</h1>
+      <p class="intro">Uns interessiert Deine persönliche Perspektive auf Kunst, ihre Entstehung und die Geschichten, die Du mit ihr verbindest.</p>
+    </div>
+  </header>
+
+  <main>
+    <form id="survey" novalidate>
+      <section class="card" aria-labelledby="q1-title">
+        <div class="question-number">01</div>
+        <div class="question-content">
+          <h2 id="q1-title">In welcher Rolle beschäftigst Du Dich mit Kunst?</h2>
+          <p class="hint">Mehrfachauswahl möglich</p>
+          <div class="choice-grid" id="roles">
+            <label class="check"><input type="checkbox" name="roles" value="artist"><span>Künstler/in</span></label>
+            <label class="check"><input type="checkbox" name="roles" value="buyer_collector"><span>Käufer/in oder Sammler/in</span></label>
+            <label class="check"><input type="checkbox" name="roles" value="gallery_institution"><span>Galerie oder Museum/Kulturinstitution</span></label>
+            <label class="check"><input type="checkbox" name="roles" value="interested"><span>Kunstinteressierte Person</span></label>
+            <label class="check"><input type="checkbox" name="roles" value="other" id="other-role-toggle"><span>Sonstiges</span></label>
+          </div>
+          <div class="conditional" id="other-role-wrap" hidden>
+            <label for="other-role">Welche Rolle?</label>
+            <input id="other-role" name="otherRole" type="text" maxlength="200" autocomplete="off">
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q2-title">
+        <div class="question-number">02</div>
+        <div class="question-content">
+          <h2 id="q2-title">Wie wichtig ist es Dir, die Entstehungsgeschichte eines Kunstwerks, die Story zum Kunstwerk sowie die Geschichte des Künstlers oder der Künstlerin zu kennen?</h2>
+          <div class="scale" data-name="originImportance"></div>
+          <div class="conditional reason" data-reason-for="originImportance" hidden>
+            <label for="origin-reason">Was ist der wichtigste Grund für Deine Bewertung?</label>
+            <textarea id="origin-reason" name="originReason" rows="3" maxlength="2000"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q3-title">
+        <div class="question-number">03</div>
+        <div class="question-content">
+          <h2 id="q3-title">Wenn bei der Entstehung eines Kunstwerks KI eingesetzt wurde: Ist das Kunstwerk für Dich …</h2>
+          <div class="contact-options">
+            <label class="radio-card"><input type="radio" name="aiValueImpact" value="less"><span>weniger wert</span></label>
+            <label class="radio-card"><input type="radio" name="aiValueImpact" value="same"><span>gleich viel wert</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q4-title">
+        <div class="question-number">04</div>
+        <div class="question-content">
+          <h2 id="q4-title">Stell Dir zwei Kunstwerke vor, die Dich gleichermaßen ansprechen. Bei einem wurde im gesamten kreativen Prozess keine KI eingesetzt, beim anderen schon. Wie stark würde dieses Wissen Deine Entscheidung beeinflussen?</h2>
+          <div class="scale" data-name="comparisonImpact"></div>
+          <div class="conditional reason" data-reason-for="comparisonImpact" hidden>
+            <label for="comparison-reason">Was ist der wichtigste Grund für Deine Entscheidung?</label>
+            <textarea id="comparison-reason" name="comparisonReason" rows="3" maxlength="2000"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q5-title">
+        <div class="question-number">05</div>
+        <div class="question-content">
+          <h2 id="q5-title">Welche Emotionen hast Du, wenn Du an den Einsatz von KI im Kunstbereich denkst – etwa bei Design, Malerei oder Musik?</h2>
+          <label class="sr-only" for="ai-emotions">Deine Antwort</label>
+          <textarea id="ai-emotions" name="aiEmotions" rows="5" maxlength="2000" placeholder="Deine Gedanken …" required></textarea>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q6-title">
+        <div class="question-number">06</div>
+        <div class="question-content">
+          <h2 id="q6-title">Was ist Dir am Entstehungsprozess eines Kunstwerks besonders wichtig?</h2>
+          <label class="sr-only" for="conditions">Deine Antwort</label>
+          <textarea id="conditions" name="conditions" rows="5" maxlength="2000" placeholder="Deine Gedanken …" required></textarea>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q7-title">
+        <div class="question-number">07</div>
+        <div class="question-content">
+          <h2 id="q7-title">Wie bewertest Du es, wenn generative KI ohne Zustimmung und Vergütung auf urheberrechtlich geschützten Werken trainiert wird und dadurch neue Bilder, Texte oder Musik erzeugen kann, die den Stil, die Motive oder Figuren der ursprünglichen Kreativschaffenden deutlich nachahmen?</h2>
+          <div class="scale" data-name="copyrightAcceptance"></div>
+          <div class="conditional reason" data-reason-for="copyrightAcceptance" hidden>
+            <label for="copyright-reason">Was ist der wichtigste Grund für Deine Bewertung?</label>
+            <textarea id="copyright-reason" name="copyrightReason" rows="3" maxlength="2000"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="q8-title">
+        <div class="question-number">08</div>
+        <div class="question-content">
+          <h2 id="q8-title">Würdest Du KI-freie Kunst unterstützen?</h2>
+          <div class="scale" data-name="aiFreeSupport"></div>
+          <div class="conditional reason" data-reason-for="aiFreeSupport" hidden>
+            <label for="support-reason">Was ist der wichtigste Grund für Deine Bewertung?</label>
+            <textarea id="support-reason" name="supportReason" rows="3" maxlength="2000"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="card card--contact" aria-labelledby="contact-title">
+        <div class="question-number">+</div>
+        <div class="question-content">
+          <p class="optional">Optional</p>
+          <h2 id="contact-title">Dürfen wir Dich kontaktieren, um das Thema KI in Kunst mit Dir zu diskutieren?</h2>
+          <div class="contact-options">
+            <label class="radio-card"><input type="radio" name="contactPermission" value="yes"><span>Ja, gerne</span></label>
+            <label class="radio-card"><input type="radio" name="contactPermission" value="no"><span>Nein, danke</span></label>
+          </div>
+          <div class="conditional" id="email-wrap" hidden>
+            <label for="email">Deine E-Mail-Adresse</label>
+            <input id="email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" placeholder="name@beispiel.de">
+            <p class="privacy-note">Wir verwenden Deine E-Mail-Adresse ausschließlich, um Dich zu diesem Thema zu kontaktieren.</p>
+          </div>
+        </div>
+      </section>
+
+      <div id="form-error" class="message message--error" role="alert" hidden></div>
+      <button class="submit" type="submit">Antwort absenden <span aria-hidden="true">→</span></button>
+      <p class="closing-note">Danke, dass Du Deine Perspektive mit uns teilst.</p>
+    </form>
+
+    <section id="success" class="success" hidden tabindex="-1">
+      <div class="success__mark" aria-hidden="true">✓</div>
+      <p class="eyebrow">Antwort gespeichert</p>
+      <h2>Danke für Deine Perspektive.</h2>
+      <p>Deine Antworten helfen uns, besser zu verstehen, wie Menschen über KI und Kunst denken.</p>
+    </section>
+  </main>
+
+  <script src="app.js?v=20261130-0646" defer></script>
+</body>
+</html>
